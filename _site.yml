@@ -8,6 +8,8 @@ navbar:
       menu:
         - text: "Current: Oncology"
           href: portfolio_onc.html
+        - text: "Dissertation"
+          href: portfolio_dissertation.html
         - text: "Past Experience: Obstetrics & Gynecology"
           href: portfolio_obgyn.html
         - text: "Service"

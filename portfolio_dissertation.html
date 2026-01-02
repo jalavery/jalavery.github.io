@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+
+
+
+<title>Dissertation</title>
+
+<script src="site_libs/header-attrs-2.29/header-attrs.js"></script>
+<script src="site_libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link href="site_libs/bootstrap-3.3.5/css/paper.min.css" rel="stylesheet" />
+<script src="site_libs/bootstrap-3.3.5/js/bootstrap.min.js"></script>
+<script src="site_libs/bootstrap-3.3.5/shim/html5shiv.min.js"></script>
+<script src="site_libs/bootstrap-3.3.5/shim/respond.min.js"></script>
+<style>h1 {font-size: 34px;}
+       h1.title {font-size: 38px;}
+       h2 {font-size: 30px;}
+       h3 {font-size: 24px;}
+       h4 {font-size: 18px;}
+       h5 {font-size: 16px;}
+       h6 {font-size: 12px;}
+       code {color: inherit; background-color: rgba(0, 0, 0, 0.04);}
+       pre:not([class]) { background-color: white }</style>
+<script src="site_libs/navigation-1.1/tabsets.js"></script>
+<link href="site_libs/highlightjs-9.12.0/default.css" rel="stylesheet" />
+<script src="site_libs/highlightjs-9.12.0/highlight.js"></script>
+<link href="site_libs/font-awesome-6.5.2/css/all.min.css" rel="stylesheet" />
+<link href="site_libs/font-awesome-6.5.2/css/v4-shims.min.css" rel="stylesheet" />
+
+<style type="text/css">
+  code{white-space: pre-wrap;}
+  span.smallcaps{font-variant: small-caps;}
+  span.underline{text-decoration: underline;}
+  div.column{display: inline-block; vertical-align: top; width: 50%;}
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+  ul.task-list{list-style: none;}
+    </style>
+
+<style type="text/css">code{white-space: pre;}</style>
+<script type="text/javascript">
+if (window.hljs) {
+  hljs.configure({languages: []});
+  hljs.initHighlightingOnLoad();
+  if (document.readyState && document.readyState === "complete") {
+    window.setTimeout(function() { hljs.initHighlighting(); }, 0);
+  }
+}
+</script>
+
+
+
+
+
+
+
+
+
+<style type = "text/css">
+.main-container {
+  max-width: 940px;
+  margin-left: auto;
+  margin-right: auto;
+}
+img {
+  max-width:100%;
+}
+.tabbed-pane {
+  padding-top: 12px;
+}
+.html-widget {
+  margin-bottom: 20px;
+}
+button.code-folding-btn:focus {
+  outline: none;
+}
+summary {
+  display: list-item;
+}
+details > summary > p:only-child {
+  display: inline;
+}
+pre code {
+  padding: 0;
+}
+</style>
+
+
+<style type="text/css">
+.dropdown-submenu {
+  position: relative;
+}
+.dropdown-submenu>.dropdown-menu {
+  top: 0;
+  left: 100%;
+  margin-top: -6px;
+  margin-left: -1px;
+  border-radius: 0 6px 6px 6px;
+}
+.dropdown-submenu:hover>.dropdown-menu {
+  display: block;
+}
+.dropdown-submenu>a:after {
+  display: block;
+  content: " ";
+  float: right;
+  width: 0;
+  height: 0;
+  border-color: transparent;
+  border-style: solid;
+  border-width: 5px 0 5px 5px;
+  border-left-color: #cccccc;
+  margin-top: 5px;
+  margin-right: -10px;
+}
+.dropdown-submenu:hover>a:after {
+  border-left-color: #adb5bd;
+}
+.dropdown-submenu.pull-left {
+  float: none;
+}
+.dropdown-submenu.pull-left>.dropdown-menu {
+  left: -100%;
+  margin-left: 10px;
+  border-radius: 6px 0 6px 6px;
+}
+</style>
+
+<script type="text/javascript">
+// manage active state of menu based on current page
+$(document).ready(function () {
+  // active menu anchor
+  href = window.location.pathname
+  href = href.substr(href.lastIndexOf('/') + 1)
+  if (href === "")
+    href = "index.html";
+  var menuAnchor = $('a[href="' + href + '"]');
+
+  // mark the anchor link active (and if it's in a dropdown, also mark that active)
+  var dropdown = menuAnchor.closest('li.dropdown');
+  if (window.bootstrap) { // Bootstrap 4+
+    menuAnchor.addClass('active');
+    dropdown.find('> .dropdown-toggle').addClass('active');
+  } else { // Bootstrap 3
+    menuAnchor.parent().addClass('active');
+    dropdown.addClass('active');
+  }
+
+  // Navbar adjustments
+  var navHeight = $(".navbar").first().height() + 15;
+  var style = document.createElement('style');
+  var pt = "padding-top: " + navHeight + "px; ";
+  var mt = "margin-top: -" + navHeight + "px; ";
+  var css = "";
+  // offset scroll position for anchor links (for fixed navbar)
+  for (var i = 1; i <= 6; i++) {
+    css += ".section h" + i + "{ " + pt + mt + "}\n";
+  }
+  style.innerHTML = "body {" + pt + "padding-bottom: 40px; }\n" + css;
+  document.head.appendChild(style);
+});
+</script>
+
+<!-- tabsets -->
+
+<style type="text/css">
+.tabset-dropdown > .nav-tabs {
+  display: inline-table;
+  max-height: 500px;
+  min-height: 44px;
+  overflow-y: auto;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.tabset-dropdown > .nav-tabs > li.active:before, .tabset-dropdown > .nav-tabs.nav-tabs-open:before {
+  content: "\e259";
+  font-family: 'Glyphicons Halflings';
+  display: inline-block;
+  padding: 10px;
+  border-right: 1px solid #ddd;
+}
+
+.tabset-dropdown > .nav-tabs.nav-tabs-open > li.active:before {
+  content: "\e258";
+  font-family: 'Glyphicons Halflings';
+  border: none;
+}
+
+.tabset-dropdown > .nav-tabs > li.active {
+  display: block;
+}
+
+.tabset-dropdown > .nav-tabs > li > a,
+.tabset-dropdown > .nav-tabs > li > a:focus,
+.tabset-dropdown > .nav-tabs > li > a:hover {
+  border: none;
+  display: inline-block;
+  border-radius: 4px;
+  background-color: transparent;
+}
+
+.tabset-dropdown > .nav-tabs.nav-tabs-open > li {
+  display: block;
+  float: none;
+}
+
+.tabset-dropdown > .nav-tabs > li {
+  display: none;
+}
+</style>
+
+<!-- code folding -->
+
+
+
+
+</head>
+
+<body>
+
+
+<div class="container-fluid main-container">
+
+
+
+
+<div class="navbar navbar-default  navbar-fixed-top" role="navigation">
+  <div class="container">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-bs-toggle="collapse" data-target="#navbar" data-bs-target="#navbar">
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+      <a class="navbar-brand" href="index.html">Jessica Lavery</a>
+    </div>
+    <div id="navbar" class="navbar-collapse collapse">
+      <ul class="nav navbar-nav">
+        
+      </ul>
+      <ul class="nav navbar-nav navbar-right">
+        <li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    portfolio
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="portfolio_onc.html">Current: Oncology</a>
+    </li>
+    <li>
+      <a href="portfolio_dissertation.html">Dissertation</a>
+    </li>
+    <li>
+      <a href="portfolio_obgyn.html">Past Experience: Obstetrics &amp; Gynecology</a>
+    </li>
+    <li>
+      <a href="portfolio_service.html">Service</a>
+    </li>
+  </ul>
+</li>
+<li>
+  <a href="files/lavery_pagedown_resume.html">CV</a>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    blog
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="blog_grad_school.html">Deciding on a Doctorate in Biostatistics</a>
+    </li>
+    <li>
+      <a href="blog_timetrackr.html">{timetrackR}</a>
+    </li>
+    <li>
+      <a href="blog_cws_social_media_webinar.html">CWS Social Media Webinar</a>
+    </li>
+  </ul>
+</li>
+<li>
+  <a href="hobbies.html">hobbies</a>
+</li>
+<li>
+  <a href="https://www.mskcc.org/profile/jessica-lavery">
+    <span class="fa fa-envelope fa-lg"></span>
+     
+  </a>
+</li>
+<li>
+  <a href="https://scholar.google.com/citations?user=4_XbhlgAAAAJ&amp;hl=en">
+    <span class="ai ai-google-scholar-square ai-lg"></span>
+     
+  </a>
+</li>
+<li>
+  <a href="https://www.linkedin.com/in/jalavery/">
+    <span class="fa fa-linkedin fa-lg"></span>
+     
+  </a>
+</li>
+<li>
+  <a href="https://github.com/jalavery">
+    <span class="fa fa-github fa-lg"></span>
+     
+  </a>
+</li>
+      </ul>
+    </div><!--/.nav-collapse -->
+  </div><!--/.container -->
+</div><!--/.navbar -->
+
+<div id="header">
+
+
+
+<h1 class="title toc-ignore">Dissertation</h1>
+
+</div>
+
+
+<p><link rel="stylesheet" href="fonts/academicons.min.css"/></p>
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-137654852-1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-137654852-1');
+</script>
+<p>Since 2022, I have been working with <a
+href="https://www.publichealth.columbia.edu/profile/yuanjia-wang-phd">Dr. Yuanjia
+Wang</a>, Professor of Biostatistics at Columbia University, on my
+doctoral dissertation. Our work is focused on estimating heterogeneous
+treatment effects (HTE) in the setting of observational clinico-genomic
+data for salient time-to-event endpoints in oncology. All work has been
+done jointly with Dr. Yuan Chen (MSKCC) and Dr. Katherine Panageas
+(MSKCC).</p>
+<p><strong>Publications:</strong></p>
+<p><strong>Lavery JA</strong>, Chen Y, Panageas KS, Wang Y. Unveiling
+non-small cell lung cancer treatment effect heterogeneity: a comparative
+analysis of statistical methods. J Natl Cancer Inst. 2025 Oct
+1;117(10):2062-2072. doi: 10.1093/jnci/djaf176. PubMed PMID: 40637678;
+PubMed Central PMCID: PMC12505139.</p>
+<p><strong>Presentations:</strong></p>
+<ul>
+<li><p><strong>Assessing Heterogeneous Treatment Effects for
+Time-to-Event Outcomes with a Mixture of Survival Models (ENAR
+Contributed Session, 2025)</strong>: Heterogeneous treatment effect
+(HTE) estimation enables identification of subgroups of patients that
+respond differently to treatment and can be leveraged to improve patient
+outcomes. We previously evaluated several methods for estimating HTE in
+the context of time-to-event endpoints. We compared log-linear mixture
+models with inverse probability of censoring weights to Cox models,
+accelerated failure time models, and causal survival forests, and
+demonstrated that mixture models are a promising method for detecting
+HTE. We now extend the mixture model approach to handle censoring more
+effectively by using a mixture of survival models. This method assigns
+patients to subgroups and estimates treatment effects using the
+classification expectation-maximization algorithm, adapted to
+incorporate a covariate in the classification step. We will present a
+robust simulation study evaluating the performance of this method under
+different settings, varying the underlying distribution, sample size,
+and extent of censoring. We apply this approach to a case study
+utilizing data from the American Association for Cancer Research Project
+GENIE BPC, a clinico-genomic database of patients with cancer.</p></li>
+<li><p><strong>Assessing Heterogeneous Treatment Effects with
+Time-to-Event Outcomes (ENAR Contributed Session, 2024)</strong>: To
+identify heterogenous treatment effects, Cox models with interaction
+terms have traditionally been presented in the medical literature.
+Recent methodological developments, including causal survival forests
+and Bayesian mixture models, enable a more flexible approach to
+modeling. Utilizing the American Association for Cancer Research Project
+GENIE BPC data, a multi-institution clinico-genomic database of patients
+with cancer, we will present methods to evaluate heterogeneous treatment
+effects of patients with advanced non-small cell lung cancer with
+time-to-event outcomes. For patients with NSCLC, immunotherapy has
+become standard of care for patients lacking a targetable genomic
+alteration, and it is unknown whether the addition of chemotherapy
+improves survival. Cox models, causal survival forests, and Bayesian
+mixture models were applied to identify features associated with
+variation in progression-free survival following treatment with
+immunotherapy alone versus with chemotherapy. We will contrast the
+assumptions of modeling approaches, proper adjustments of confounding,
+the resulting conclusions that can be drawn from each model, and present
+estimates of average treatment effects and conditional treatment
+effects.</p></li>
+</ul>
+
+
+
+
+</div>
+
+<script>
+
+// add bootstrap table styles to pandoc tables
+function bootstrapStylePandocTables() {
+  $('tr.odd').parent('tbody').parent('table').addClass('table table-condensed');
+}
+$(document).ready(function () {
+  bootstrapStylePandocTables();
+});
+
+
+</script>
+
+<!-- tabsets -->
+
+<script>
+$(document).ready(function () {
+  window.buildTabsets("TOC");
+});
+
+$(document).ready(function () {
+  $('.tabset-dropdown > .nav-tabs > li').click(function () {
+    $(this).parent().toggleClass('nav-tabs-open');
+  });
+});
+</script>
+
+<!-- code folding -->
+
+
+<!-- dynamically load mathjax for compatibility with self-contained -->
+<script>
+  (function () {
+    var script = document.createElement("script");
+    script.type = "text/javascript";
+    script.src  = "https://mathjax.rstudio.com/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML";
+    document.getElementsByTagName("head")[0].appendChild(script);
+  })();
+</script>
+
+</body>
+</html>
