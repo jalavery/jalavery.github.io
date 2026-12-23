@@ -6,7 +6,7 @@ navbar:
     
     - text: "portfolio"
       menu:
-        - text: "Current: Oncology"
+        - text: "Oncology"
           href: portfolio_onc.html
         - text: "Dissertation"
           href: portfolio_dissertation.html

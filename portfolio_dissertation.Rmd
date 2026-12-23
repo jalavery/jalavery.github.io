@@ -20,7 +20,9 @@ Since 2022, I have been working with [Dr. Yuanjia Wang](https://www.publichealth
 
 **Publications:**
 
-**Lavery JA**, Chen Y, Panageas KS, Wang Y. Unveiling non-small cell lung cancer treatment effect heterogeneity: a comparative analysis of statistical methods. J Natl Cancer Inst. 2025 Oct 1;117(10):2062-2072. doi: 10.1093/jnci/djaf176. PubMed PMID: 40637678; PubMed Central PMCID: PMC12505139.
+**Lavery JA**, Chen Y, Panageas KS, Wang Y. [Unveiling non-small cell lung cancer treatment effect heterogeneity: a comparative analysis of statistical methods](https://academic.oup.com/jnci/article/117/10/2062/8196164). J Natl Cancer Inst. 2025 Oct 1;117(10):2062-2072. doi: 10.1093/jnci/djaf176. PubMed PMID: 40637678; PubMed Central PMCID: PMC12505139.
+
+  * Featured under the 2025 [JNCI Early Career Investigator Author Showcase](https://academic.oup.com/jnci/pages/authors-2025)
 
 
 **Presentations:**
